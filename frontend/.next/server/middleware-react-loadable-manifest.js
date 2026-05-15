@@ -1,1 +1,0 @@
-self.__REACT_LOADABLE_MANIFEST="{\"app\\\\graph\\\\page.tsx -> @/components/Graph/CurriculumGraph\":{\"id\":\"app\\\\graph\\\\page.tsx -> @/components/Graph/CurriculumGraph\",\"files\":[\"static/css/_app-pages-browser_src_components_Graph_CurriculumGraph_tsx.css\",\"static/chunks/_app-pages-browser_src_components_Graph_CurriculumGraph_tsx.js\"]}}"
