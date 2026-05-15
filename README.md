@@ -138,7 +138,7 @@ smartcourse-its/
 
 | Member | NRP | Role |
 |---|---|---|
-| Bradley Widjaja | 5025231036 | Frontend + Documentation |
-| Amadeo Yesa | 5025231160 | Backend + Algorithms |
+| Bradley Widjaja | 5025231036 | 50%: Frontend + Documentation |
+| Amadeo Yesa | 5025231160 | 50%: Backend + Algorithms |
 
 ---
